@@ -8,6 +8,8 @@
 
 <div align="center">
 
+<br>
+
 [![Portfolio](https://img.shields.io/badge/portfolio-bysemaj.com-b8924a?style=for-the-badge&logo=safari&logoColor=b8924a&labelColor=0d1421)](https://bysemaj.com)
 [![LinkedIn](https://img.shields.io/badge/linkedin-semajzandrews-b8924a?style=for-the-badge&logo=linkedin&logoColor=b8924a&labelColor=0d1421)](https://linkedin.com/in/semajzandrews)
 [![Email](https://img.shields.io/badge/email-semajzandrews@gmail.com-b8924a?style=for-the-badge&logo=gmail&logoColor=b8924a&labelColor=0d1421)](mailto:semajzandrews@gmail.com)
