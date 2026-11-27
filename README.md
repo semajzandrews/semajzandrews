@@ -8,10 +8,6 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=28&duration=2800&pause=500&color=B8924A&center=true&vCenter=true&width=780&lines=I+build+across+AI%2C+web%2C+and+mobile%2C+and+ship+it.;Fast+to+market.+Easy+to+scale.+Hard+to+forget.;Multi-agent+AI+build+pipeline+on+the+Claude+API+%2B+MCP;84+live+web+applications+designed+and+deployed;Native+iOS+for+Fortune+500+client+engagements)](https://bysemaj.com)
-
-<br>
-
 [![Portfolio](https://img.shields.io/badge/portfolio-bysemaj.com-b8924a?style=for-the-badge&logo=safari&logoColor=b8924a&labelColor=0d1421)](https://bysemaj.com)
 [![LinkedIn](https://img.shields.io/badge/linkedin-semajzandrews-b8924a?style=for-the-badge&logo=linkedin&logoColor=b8924a&labelColor=0d1421)](https://linkedin.com/in/semajzandrews)
 [![Email](https://img.shields.io/badge/email-semajzandrews@gmail.com-b8924a?style=for-the-badge&logo=gmail&logoColor=b8924a&labelColor=0d1421)](mailto:semajzandrews@gmail.com)
